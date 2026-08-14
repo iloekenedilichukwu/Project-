@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.site-header {
+    background-color: #7ea5bd;
+    height: 84px;
+}
+.header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    height: 100%; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+    position: relative;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #070707;
+    text-decoration: none;
+}
+
+
+.nav-links a{
+    text-decoration: none;
+    display: inline-block;
+
+    padding: 8px 14px;
+    color: #070707;
+    font-size: 0.9rem;
+}
+.section-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 16px;
+    text-align: center;
+    color: #051c36;
+}
+.section-subtitle {
+    text-align: center;
+}
+.main-content {
+    display: flex;
+    justify-content: center;
+}
+.product-section {
+    margin-top: 20px;
+    max-width: 1100px;
+    
+}
+
+.product-grid {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    /* align-items: center; */
+    padding: 0 40px;
+}
+.card {
+    background-color: white;
+    border-radius: 8px;
+    border: 3px solid #a9328a;
+    /* width: 350px; */
+    height: 200px;
+    padding: 24px;
+}
+.card-title {
+    text-align: center;
+    margin-bottom: 12px;
+}
+/* .card-desc {
+    font-weight: bold;
+} */
+.card-footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+}
+.card-price {
+    font-weight: bold;
+}
+.btn {
+    background-color: #a9328a;
+    color: black;
+    padding: 4px;
+    border-radius: 8px;
+}
